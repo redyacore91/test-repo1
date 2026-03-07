@@ -1,0 +1,10 @@
+{
+  "name": "test-repo1",
+  "version": "1.0.0",
+  "dependencies": {
+    "@midnight-ntwrk/compact-runtime": "^0.14.0",
+    "@midnight-ntwrk/midnight-js": "^3.0.0",
+    "@midnight-ntwrk/wallet-sdk": "^1.0.0",
+    "@midnight-ntwrk/dapp-api": "^4.0.0"
+  }
+}
